@@ -1,0 +1,19 @@
+{
+  "england-and-wales": {
+    "division": "england-and-wales",
+    "events": [
+      {"title": "Good Friday", "date": "2027-03-26", "notes": "", "bunting": false},
+      {"title": "Christmas Day", "date": "2026-12-25", "notes": "", "bunting": true},
+      {"title": "Boxing Day", "date": "2026-12-28", "notes": "Substitute day", "bunting": true},
+      {"title": "New Year's Day", "date": "2027-01-01", "notes": "", "bunting": true},
+      {"title": "Easter Monday", "date": "2027-03-29", "notes": "", "bunting": true}
+    ]
+  },
+  "scotland": {
+    "division": "scotland",
+    "events": [
+      {"title": "New Year's Day", "date": "2027-01-01", "notes": "", "bunting": true},
+      {"title": "2nd January", "date": "2027-01-04", "notes": "Substitute day", "bunting": true}
+    ]
+  }
+}
