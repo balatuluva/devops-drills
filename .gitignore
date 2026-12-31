@@ -1,3 +1,4 @@
 *.txt
 *.log
 sysinfo.log
+tests/access.log
