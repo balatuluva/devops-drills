@@ -1,6 +1,5 @@
 from log_top import count_ips, main, parse_ip, top_n
 
-
 def test_parse_ip_valid_line():
     line = '10.0.0.4 - - [21/Nov/2026:07:00:00] "GET /item/0 HTTP/1.1" 200 512'
     assert parse_ip(line) == "10.0.0.4"

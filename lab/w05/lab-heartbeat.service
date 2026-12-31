@@ -1,0 +1,12 @@
+[Unit]
+Description=Lab heartbeat (mock service for practice)
+
+[Service]
+Type=simple
+ExecStart=/usr/local/bin/lab-heartbeat.sh
+DynamicUser=yes
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
