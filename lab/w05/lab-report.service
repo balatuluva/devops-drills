@@ -1,0 +1,7 @@
+[Unit]
+Description=Lab report (oneshot job run by lab-report.timer)
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/lab-report.sh
+DynamicUser=yes
